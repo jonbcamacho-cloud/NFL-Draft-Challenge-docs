@@ -50,12 +50,10 @@ This document formalizes the architectural decisions and system constraints for 
 *   **Data Licensing:** The app is a private, friends-only tool for the current season, mitigating immediate proprietary data concerns.
 *   **Stress Testing:** Large-scale concurrent load testing is out of scope for the friends-and-family MVP.
 
-## 5. Trade Simulator Logic (TBD)
+## 5. Trade Simulator Logic
 
-The Mock Draft Builder includes a Trade Simulator. The architectural rules governing how state mutates when a trade is executed are currently pending definition.
-
-*   **Asset Scope:** [TBD]
-*   **Multi-Team Trades:** [TBD]
-*   **Undo Mechanism:** [TBD]
-*   **Re-trading:** [TBD]
-*   **Value Meter:** [TBD]
+### Decision 7: Trade Mechanics & Scope
+*   **Context:** Handling user-predicted trades and board mutation.
+*   **Decision:** The simulator supports 2-team trades with dynamic pick ownership (allowing re-trading of acquired picks). Non-1st-round assets are visual-only. Undoing a trade requires manual reversal.
+*   **Rationale:** Balances realism (visual assets, re-trading) with MVP development velocity (no complex ledger, no 3-team algorithms, no trade value chart).
+*   **Status:** Locked.

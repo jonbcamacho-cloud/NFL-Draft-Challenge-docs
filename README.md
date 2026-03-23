@@ -33,16 +33,11 @@ The scoring engine evaluates each of the 32 pick slots using a two-layer system:
 
 For full scoring logic, including tie-breakers and leaderboard calculations, see [docs/SCORING_ENGINE.md](docs/SCORING_ENGINE.md).
 
-## Trade Simulator (TBD)
+## Trade Simulator
 
-The Mock Draft Builder includes a Trade Simulator allowing users to predict trades and mutate their personal draft board. 
+The Mock Draft Builder includes a Trade Simulator allowing users to predict 2-team trades and dynamically mutate their personal draft board. It supports visual-only non-1st-round assets for realism and allows for chained re-trading of acquired picks.
 
-**Status:** Architecture pending final definition of the following rules:
-*   [ ] Asset Scope (Are non-1st-round assets visual-only or excluded?)
-*   [ ] Multi-Team Trades (Are 3-team trades supported?)
-*   [ ] Undo Mechanism (Ledger vs. Manual Reverse)
-*   [ ] Re-trading (Can a user trade a pick they just acquired?)
-*   [ ] Value Meter (Is a trade value indicator shown?)
+For full mechanics and UI rules, see [docs/TRADE_SIMULATOR.md](docs/TRADE_SIMULATOR.md).
 
 ## Database Schema (MVP)
 
